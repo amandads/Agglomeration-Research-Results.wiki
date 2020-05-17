@@ -3,6 +3,11 @@ This wiki presents the online appendix for the work "On the Identification and E
 
 # Ground Truth Selected Systems
 
+The first column of the table presents the system name and its respective version. The second column presents its total number of lines of code, and third and fourth columns presents the number of classes of the system and the number of the methods of the system, respectively. The fifth column presents the domain that the system belong, according with the classification of Tempero et al. The last column presents the total number of Bad Smell found in the system.
+
+![Systems Belonging to Ground Truth](https://github.com/amandads/Agglomeration-Research-Results/blob/master/SystemTable.PNG)
+
+
 # Ground Truth Evaluation Questions
 
 These questions are organized by the level of granularity. An instance may be of the class level or the method level. The questions are further organized by the bad smell that it address. In front of each question is the expected result to consider the instance as containing the evaluated smell. It is worth mentioning that each evaluator answered six questions for each instance evaluated, mitigating the bias of knowing which bad smell he/she is evaluating.
@@ -24,7 +29,7 @@ These questions are organized by the level of granularity. An instance may be of
 2. Does the method use far more attributes from other classes than its own? Yes
 3. Do the used "foreign" attributes belong to very few other classes? Yes
 
-###Long Method
+### Long Method
 1. Does the method have many conditional branches? Yes
 2. Does the method is excessively large? Yes
 3. Does the method use many variables? Yes
