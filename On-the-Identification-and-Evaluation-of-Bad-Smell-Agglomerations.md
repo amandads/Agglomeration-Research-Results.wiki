@@ -1,8 +1,34 @@
 This wiki presents the online appendix for the work "On the Identification and Evaluation of Bad Smell Agglomerations" by Amanda Santana, Daniel Cruz and Eduardo Figueiredo.
 
+
 # Ground Truth Selected Systems
 
 # Ground Truth Evaluation Questions
+
+These questions are organized by the level of granularity. An instance may be of the class level or the method level. The questions are further organized by the bad smell that it address. In front of each question is the expected result to consider the instance as containing the evaluated smell. It is worth mentioning that each evaluator answered six questions for each instance evaluated, mitigating the bias of knowing which bad smell he/she is evaluating.
+
+## Class Level Questions
+### God Class
+1. Does the class have more than one responsibility? Yes
+2. Does the class have functionality that would fit better into other classes? Yes
+3. Would splitting up the class improve the overall design? Yes
+
+### Refused Bequest
+1. Does the class use only a little of parent's behavior? Yes
+2. Does the parent class provide more than a few protected members? Yes
+3. Does the class is too small/simple? No
+
+## Method Level Questions
+### Feature Envy
+1. Does the method use directly more than a few attributes of other classes? Yes
+2. Does the method use far more attributes from other classes than its own? Yes
+3. Do the used "foreign" attributes belong to very few other classes? Yes
+
+###Long Method
+1. Does the method have many conditional branches? Yes
+2. Does the method is excessively large? Yes
+3. Does the method use many variables? Yes
+
 
 # Downloading Ground Truth
 
