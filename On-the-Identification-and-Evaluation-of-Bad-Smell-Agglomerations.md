@@ -60,6 +60,7 @@ The Ground Truth can be viewed and downloaded [Here](https://github.com/amandads
    <th>DIT: 0.396<\th>
    <th>RFC: 1.302<\th>
    <th>MaxNest: 0.231<\th>
+   <th>Homogeneous FE<\th>
  <\tr>
 
 <\table>
