@@ -42,7 +42,7 @@ The Ground Truth can be viewed and downloaded [Here](https://github.com/amandads
 
 <table style="width:100%">
  <tr>
-   <th scope="col" colspan="5">Agglomeration Type<\th>
+   <th scope="col" colspan="1">Agglomeration Type<\th>
    <th scope="col" colspan="5">Heterogeneous<\th>
    <th scope="col" colspan="5">Homogeneous FE<\th>
    <th scope="col" colspan="5">Homogeneous LM<\th>
