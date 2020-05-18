@@ -39,3 +39,9 @@ These questions are organized by the level of granularity. An instance may be of
 The Ground Truth can be viewed and downloaded [Here](https://github.com/amandads/Agglomeration-Research-Results/blob/master/agglClassified.txt)
 
 # Cohen's d Results
+
+<table style="width:100%">
+ <tr>
+   <th>Agglomeration Type<\th>
+
+<\th>
