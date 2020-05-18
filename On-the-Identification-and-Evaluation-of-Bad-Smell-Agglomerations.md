@@ -39,28 +39,3 @@ These questions are organized by the level of granularity. An instance may be of
 The Ground Truth can be viewed and downloaded [Here](https://github.com/amandads/Agglomeration-Research-Results/blob/master/agglClassified.txt)
 
 # Cohen's d Results
-
-<table style="width:100%">
- <tr>
-   <th scope="col" colspan="1">Agglomeration Type<\th>
-   <th rowspan="5">Heterogeneous<\th>
-   <th scope="col" colspan="5">Homogeneous FE<\th>
-   <th scope="col" colspan="5">Homogeneous LM<\th>
-   <th scope="col" colspan="5">Isolated LC<\th>
-   <th scope="col" colspan="5">Isolated RB<\th>
-   <th scope="col" colspan="5">Isolated LM<\th>
-   <th scope="col" colspan="5">Isolated FE<\th>
-   <th scope="col" colspan="5">Clean Classes<\th>
- <\tr>
- 
- <tr>
-   <th>Heterogeneous<\th>
-   <th>CBO: 0.838<\th>
-   <th>WMC: 1.116<\th>
-   <th>DIT: 0.396<\th>
-   <th>RFC: 1.302<\th>
-   <th>MaxNest: 0.231<\th>
-   <th>Homogeneous FE<\th>
- <\tr>
-
-<\table>
