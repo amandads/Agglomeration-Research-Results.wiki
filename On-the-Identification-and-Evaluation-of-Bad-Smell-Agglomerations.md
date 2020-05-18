@@ -175,7 +175,7 @@ IsolFEAndIsolLC;-1.0448<br>
 IsolFEAndIsolLM;-0.8222<br>
 IsolFEAndIsolRB;-0.0562<br>
 
-# WMC
+### WMC
 HetAndIsolLC;-0.3958<br>
 HomFEAndHomLM;-0.1489<br>
 HomFEAndIsolLC;-0.9201<br>
