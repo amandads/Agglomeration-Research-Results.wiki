@@ -43,5 +43,14 @@ The Ground Truth can be viewed and downloaded [Here](https://github.com/amandads
 <table style="width:100%">
  <tr>
    <th>Agglomeration Type<\th>
+   <th>Heterogeneous<\th>
+   <th>Homogeneous FE<\th>
+   <th>Homogeneous LM<\th>
+   <th>Isolated LC<\th>
+   <th>Isolated RB<\th>
+   <th>Isolated LM<\th>
+   <th>Isolated FE<\th>
+   <th>Clean Classes<\th>
+<\tr>
 
-<\th>
+<\table>
