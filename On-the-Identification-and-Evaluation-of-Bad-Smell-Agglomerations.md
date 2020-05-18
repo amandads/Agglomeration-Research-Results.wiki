@@ -55,7 +55,7 @@ IsolFE: Classes with only one smell, the Feature Envy
 
 ## Positive Differences
 ### CBO
-HetAndClean;0.8383
+HetAndClean;0.8383 \n
 HetAndHomFE;0.4827
 HetAndHomLM;0.2234
 HetAndIsolFE;0.7577
