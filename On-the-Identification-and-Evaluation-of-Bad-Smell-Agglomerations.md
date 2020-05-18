@@ -53,8 +53,8 @@ IsolRB: Classes with only one smell, the Refused Bequest
 IsolLM: Classes with only one smell, the Long Method
 IsolFE: Classes with only one smell, the Feature Envy
 
-##Positive Differences
-###CBO
+## Positive Differences
+### CBO
 HetAndClean;0.8383
 HetAndHomFE;0.4827
 HetAndHomLM;0.2234
@@ -76,7 +76,7 @@ IsolLMAndClean;0.9585
 IsolLMAndIsolRB;0.8162
 IsolRBAndClean;0.2425
 
-###WMC
+### WMC
 HetAndClean;1.117
 HetAndHomFE;0.6559
 HetAndHomLM;0.6233
@@ -100,7 +100,7 @@ IsolLMAndClean;0.4488
 IsolLMAndIsolRB;0.3933
 IsolRBAndClean;0.1348
 
-###DIT
+### DIT
 HetAndClean;0.3955
 HetAndHomFE;0.2528
 HetAndHomLM;0.1037
@@ -119,7 +119,7 @@ IsolLMAndClean;0.4835
 IsolLMAndIsolRB;0.0523
 IsolRBAndClean;0.4482
 
-###RFC
+### RFC
 HetAndClean;1.3022
 HetAndHomFE;0.7621
 HetAndHomLM;0.7833
@@ -143,7 +143,7 @@ IsolLMAndClean;1.0671
 IsolLMAndIsolRB;1.0144
 IsolRBAndClean;0.1503
 
-###maxNest
+### maxNest
 HetAndClean;0.2308
 HetAndHomFE;0.0808
 HetAndHomLM;0.2537
@@ -164,8 +164,8 @@ IsolLCAndClean;0.5257
 IsolLCAndIsolLM;0.622
 IsolLCAndIsolRB;0.6041
 
-##Negatives
-###CBO
+## Negatives
+### CBO
 HetAndIsolLC;-0.3126
 HomFEAndHomLM;-0.3868
 HomFEAndIsolLC;-0.7744
@@ -175,7 +175,7 @@ IsolFEAndIsolLC;-1.0448
 IsolFEAndIsolLM;-0.8222
 IsolFEAndIsolRB;-0.0562
 
-#WMC
+# WMC
 HetAndIsolLC;-0.3958
 HomFEAndHomLM;-0.1489
 HomFEAndIsolLC;-0.9201
@@ -183,7 +183,7 @@ HomLMAndIsolLC;-0.8982
 IsolFEAndIsolLC;-1.1725
 IsolFEAndIsolLM;-0.22
 
-###DIT
+### DIT
 HomFEAndHomLM;-0.2002
 HomFEAndIsolLC;-0.0228
 HomFEAndIsolLM;-0.2726
@@ -196,7 +196,7 @@ IsolFEAndIsolRB;-0.3649
 IsolLCAndIsolLM;-0.2857
 IsolLCAndIsolRB;-0.2485
 
-###RFC
+### RFC
 HetAndIsolLC;-0.2992
 HomFEAndHomLM;-0.0751
 HomFEAndIsolLC;-0.9082
@@ -204,7 +204,7 @@ HomLMAndIsolLC;-0.9172
 IsolFEAndIsolLC;-1.1369
 IsolFEAndIsolLM;-0.6023
 
-###maxNest
+### maxNest
 HetAndIsolLC;-0.3093
 HomFEAndIsolLC;-0.3873
 HomLMAndClean;-0.0502
