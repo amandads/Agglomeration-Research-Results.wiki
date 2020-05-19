@@ -8,6 +8,7 @@ The first column of the table presents the system name and its respective versio
 
 ![Systems Belonging to Ground Truth](https://github.com/amandads/Agglomeration-Research-Results/blob/master/SystemTable.PNG)
 
+<br>
 Ewan Tempero, Craig Anslow, Jens Dietrich, Ted Han, Jing Li, Markus Lumpe, Hayden Melton and James Noble 'Qualitas Corpus: A Curated Collection of Java Code for Empirical Studies' 2010 Asia Pacific Software Engineering Conference (APSEC2010), pp336–345, December 2010.
 
 # Ground Truth Evaluation Questions
@@ -19,12 +20,14 @@ These questions are organized by the level of granularity. An instance may be of
 1. Does the class have more than one responsibility? Yes
 2. Does the class have functionality that would fit better into other classes? Yes
 3. Would splitting up the class improve the overall design? Yes
+<br>
 Based on: Jan Schumacher, Nico Zazworka, Forrest Shull, Carolyn Seaman, and Michele Shaw. 2010. Building empirical support for automated code smell detection. In Proceedings of the 2010 ACM-IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM ’10). Association for Computing Machinery, New York, NY, USA, Article 8, 1–10. DOI:https://doi.org/10.1145/1852786.1852797
 
 ### Refused Bequest
 1. Does the class use only a little of parent's behavior? Yes
 2. Does the parent class provide more than a few protected members? Yes
 3. Does the class is too small/simple? No
+<br>
 Based on: Michele Lanza, Radu Marinescu, and Stéphane Ducasse. 2005. Object-Oriented Metrics in Practice. Springer-Verlag, Berlin, Heidelberg.
 
 ## Method Level Questions
@@ -38,6 +41,7 @@ Based on: Michele Lanza, Radu Marinescu, and Stéphane Ducasse. 2005. Object-Ori
 1. Does the method have many conditional branches? Yes
 2. Does the method is excessively large? Yes
 3. Does the method use many variables? Yes
+<br>
 Based on: Michele Lanza, Radu Marinescu, and Stéphane Ducasse. 2005. Object-Oriented Metrics in Practice. Springer-Verlag, Berlin, Heidelberg.
 
 
