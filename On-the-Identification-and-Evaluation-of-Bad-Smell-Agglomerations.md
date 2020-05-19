@@ -35,6 +35,7 @@ Based on: Michele Lanza, Radu Marinescu, and Stéphane Ducasse. 2005. Object-Ori
 1. Does the method use directly more than a few attributes of other classes? Yes
 2. Does the method use far more attributes from other classes than its own? Yes
 3. Do the used "foreign" attributes belong to very few other classes? Yes
+<br>
 Based on: Michele Lanza, Radu Marinescu, and Stéphane Ducasse. 2005. Object-Oriented Metrics in Practice. Springer-Verlag, Berlin, Heidelberg.
 
 ### Long Method
