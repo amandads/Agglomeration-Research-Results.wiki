@@ -136,8 +136,8 @@ xmlns="http://www.w3.org/TR/REC-html40">
   <td class=xl1513443>-0.196</td>
   <td class=xl1513443>-0.881</td>
   <td class=xl1513443>-1.034</td>
-  <td class=xl1513443>0.056</td>
   <td class=xl1513443>~</td>
+  <td class=xl1513443>0.056</td>
   <td class=xl1513443>0.816</td>
   <td class=xl1513443>0.243</td>
  </tr>
