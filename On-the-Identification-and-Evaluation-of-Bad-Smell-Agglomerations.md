@@ -283,8 +283,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <body>
 
-<div id="Pasta1_13443" align=center x:publishsource="Excel">
-
 <table border=0 cellpadding=0 cellspacing=0 width=576 style='border-collapse:
  collapse;table-layout:fixed;width:432pt'>
  <col width=64 span=9 style='width:48pt'>
