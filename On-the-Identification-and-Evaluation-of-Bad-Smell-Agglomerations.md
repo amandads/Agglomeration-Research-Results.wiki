@@ -226,9 +226,10 @@ xmlns="http://www.w3.org/TR/REC-html40">
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1515424 style='height:15.0pt'>Heterogeneous</td>
+  <td class=xl1515242>~</td>
   <td class=xl1515424>0.656</td>
   <td class=xl1515424>0.623</td>
-  <td class=xl1515424></td>
+  <td class=xl1515424>-0.149</td>
   <td class=xl6315424 align=right>1.096</td>
   <td class=xl6315424 align=right>1.024</td>
   <td class=xl1515424>0.905</td>
