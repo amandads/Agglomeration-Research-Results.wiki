@@ -282,7 +282,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 </head>
 
 <body>
-<!--[if !excel]>&nbsp;&nbsp;<![endif]-->
 
 <div id="Pasta1_13443" align=center x:publishsource="Excel">
 
