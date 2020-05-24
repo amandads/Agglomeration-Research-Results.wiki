@@ -54,16 +54,7 @@ The Ground Truth can be viewed and downloaded [Here](https://github.com/amandads
 This section is organized in the following way. First, the positive and negative differences are segragated. It is worth mentioning that for a pair of categories X and Y, the d value for the pair XY is the inverse of the value for the pair YX. 
 For example, for the CBO metric, the pair Heterogeneous and Clean is 0.8383, and the pair Clean and Heterogeneous is 0.8383. 
 
-Furthermore, the positive and negative results are organized by metric. <br>
-Het: Heterogeneous classes<br>
-Clean: Classes without bad smell<br>
-HomFE: Homogeneous Feature Envy<br>
-HomLM: Homogeneous Long Method<br>
-IsolLC: Classes with only one smell, the Large Class<br>
-IsolRB: Classes with only one smell, the Refused Bequest<br>
-IsolLM: Classes with only one smell, the Long Method<br>
-IsolFE: Classes with only one smell, the Feature Envy<br>
-
+## CBO
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
