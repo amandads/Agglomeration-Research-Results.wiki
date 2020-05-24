@@ -560,9 +560,9 @@ xmlns="http://www.w3.org/TR/REC-html40">
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1517341 style='height:15.0pt'>IsolatedFE</td>
-  <td class=xl1517341>-0.840</td>
+  <td class=xl1517341>-1.091</td>
   <td class=xl1517341>-0.010</td>
-  <td class=xl1517341>-0.122</td>
+  <td class=xl1517341>-0.706</td>
   <td class=xl1517341>-1.137</td>
   <td class=xl1517341>0.397</td>
   <td class=xl1517341>~</td>
@@ -645,10 +645,10 @@ xmlns="http://www.w3.org/TR/REC-html40">
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1518230 style='height:15.0pt'>Heterogeneous</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>~</td>
   <td class=xl1518230>0.081</td>
   <td class=xl1518230>0.254</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.309</td>
   <td class=xl1518230>0.336</td>
   <td class=xl1518230>0.174</td>
   <td class=xl1518230>0.361</td>
@@ -656,10 +656,10 @@ xmlns="http://www.w3.org/TR/REC-html40">
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1518230 style='height:15.0pt'>HomogeneousFE</td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.081</td>
+  <td class=xl1518230>~</td>
   <td class=xl1518230>0.181</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.387</td>
   <td class=xl1518230>0.273</td>
   <td class=xl1518230>0.098</td>
   <td class=xl1518230>0.303</td>
@@ -667,21 +667,21 @@ xmlns="http://www.w3.org/TR/REC-html40">
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1518230 style='height:15.0pt'>HomogeneousLM</td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.254</td>
+  <td class=xl1518230>-0.181</td>
+  <td class=xl1518230>~</td>
+  <td class=xl1518230>-0.540</td>
   <td class=xl1518230>0.123</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.076</td>
   <td class=xl1518230>0.175</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-	0.050</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1518230 style='height:15.0pt'>IsolatedLC</td>
   <td class=xl1518230>0.309</td>
   <td class=xl1518230>0.387</td>
   <td class=xl1518230>0.540</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>~</td>
   <td class=xl1518230>0.604</td>
   <td class=xl1518230>0.467</td>
   <td class=xl1518230>0.622</td>
@@ -689,47 +689,47 @@ xmlns="http://www.w3.org/TR/REC-html40">
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1518230 style='height:15.0pt'>IsolatedRB</td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.336</td>
+  <td class=xl1518230>-0.273</td>
+  <td class=xl1518230>-0.123</td>
+  <td class=xl1518230>-0.604</td>
+  <td class=xl1518230>~</td>
+  <td class=xl1518230>-0.169</td>
   <td class=xl1518230>0.112</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.21</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1518230 style='height:15.0pt'>IsolatedFE</td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.174</td>
+  <td class=xl1518230>-0.098</td>
   <td class=xl1518230>0.076</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-	0.467</td>
   <td class=xl1518230>0.169</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>~</td>
   <td class=xl1518230>0.202</td>
   <td class=xl1518230>0.041</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1518230 style='height:15.0pt'>IsolatedLM</td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.361</td>
+  <td class=xl1518230>-0.303</td>
+  <td class=xl1518230>-0.175</td>
+  <td class=xl1518230>-0.622</td>
+  <td class=xl1518230>-0.112</td>
+  <td class=xl1518230>-0.202</td>
+  <td class=xl1518230>~</td>
+  <td class=xl1518230>-0.276</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1518230 style='height:15.0pt'>Clean</td>
-  <td class=xl1518230></td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.231</td>
+  <td class=xl1518230>-0.153</td>
   <td class=xl1518230>0.050</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.526</td>
   <td class=xl1518230>0.21</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>-0.041</td>
   <td class=xl1518230>0.276</td>
-  <td class=xl1518230></td>
+  <td class=xl1518230>~</td>
  </tr>
  <![if supportMisalignedColumns]>
  <tr height=0 style='display:none'>
