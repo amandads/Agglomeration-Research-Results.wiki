@@ -87,7 +87,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
   <td class=xl1513443 width=64 style='width:48pt'>Clean</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl1513443 colspan=2 style='height:15.0pt'>Heterogeneous</td>
+  <td height=20 class=xl1513443 style='height:15.0pt'>Heterogeneous</td>
   <td class=xl1513443>~</td>
   <td class=xl1513443>0.483</td>
   <td class=xl1513443>0.223</td>
