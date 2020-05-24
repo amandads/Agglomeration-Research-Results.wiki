@@ -101,8 +101,8 @@ xmlns="http://www.w3.org/TR/REC-html40">
   <td height=20 class=xl1513443 style='height:15.0pt'>HomogeneousFE</td>
   <td class=xl1513443>-0.483</td>
   <td class=xl1513443>~</td>
-  <td class=xl1513443>-0.775</td>
  <td class=xl1513443>-0.387</td>
+  <td class=xl1513443>-0.775</td>
   <td class=xl1513443>0.196</td>
   <td class=xl1513443>0.223</td>
   <td class=xl1513443>-0.317</td>
