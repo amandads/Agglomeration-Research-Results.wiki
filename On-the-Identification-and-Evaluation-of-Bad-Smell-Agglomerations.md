@@ -546,12 +546,12 @@ xmlns="http://www.w3.org/TR/REC-html40">
   <td class=xl6317341>1.256</td>
   <td class=xl6317341>1.137</td>
   <td class=xl1517341>0.957</td>
-  <td class=xl6317341>1.291</td>
+  <td class=xl6317341>1.292</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1517341 style='height:15.0pt'>IsolatedRB</td>
   <td class=xl1517341>-1.259</td>
-  <td class=xl1517341>-0.423</td>
+  <td class=xl1517341>-0.697</td>
   <td class=xl1517341>-1.107</td>
   <td class=xl1517341>-1.256</td>
   <td class=xl1517341>~</td>
@@ -562,7 +562,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1517341 style='height:15.0pt'>IsolatedFE</td>
   <td class=xl1517341>-1.091</td>
-  <td class=xl1517341>-0.010</td>
+  <td class=xl1517341>-0.422</td>
   <td class=xl1517341>-0.706</td>
   <td class=xl1517341>-1.137</td>
   <td class=xl1517341>0.397</td>
