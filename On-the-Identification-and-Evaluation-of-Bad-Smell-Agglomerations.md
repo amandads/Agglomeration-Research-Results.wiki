@@ -64,181 +64,18 @@ IsolRB: Classes with only one smell, the Refused Bequest<br>
 IsolLM: Classes with only one smell, the Long Method<br>
 IsolFE: Classes with only one smell, the Feature Envy<br>
 
-## Positive Differences
-### CBO
-HetAndClean;0.8383 <br>
-HetAndHomFE;0.4827<br>
-HetAndHomLM;0.2234<br>
-HetAndIsolFE;0.7577<br>
-HetAndIsolLM;0.2943<br>
-HetAndIsolRB;0.7434<br>
-HomFEAndClean;0.3259<br>
-HomFEAndIsolFE;0.2229<br>
-HomFEAndIsolRB;0.1965<br>
-HomLMAndClean;1.0143<br>
-HomLMAndIsolFE;0.8866<br>
-HomLMAndIsolLM;0.1061<br>
-HomLMAndIsolRB;0.8813<br>
-IsolFEAndClean;0.1764<br>
-IsolLCAndClean;1.1136<br>
-IsolLCAndIsolLM;0.6373<br>
-IsolLCAndIsolRB;1.0343<br>
-IsolLMAndClean;0.9585<br>
-IsolLMAndIsolRB;0.8162<br>
-IsolRBAndClean;0.2425<br>
-
-### WMC
-HetAndClean;1.117<br>
-HetAndHomFE;0.6559<br>
-HetAndHomLM;0.6233<br>
-HetAndIsolFE;1.0236<br>
-HetAndIsolLM;0.9052<br>
-HetAndIsolRB;1.0963<br>
-HomFEAndClean;0.4715<br>
-HomFEAndIsolFE;0.3316<br>
-HomFEAndIsolLM;0.1957<br>
-HomFEAndIsolRB;0.4262<br>
-HomLMAndClean;0.9124<br>
-HomLMAndIsolFE;0.7465<br>
-HomLMAndIsolLM;0.4979<br>
-HomLMAndIsolRB;0.9085<br>
-IsolFEAndClean;0.2964<br>
-IsolFEAndIsolRB;0.209<br>
-IsolLCAndClean;1.2397<br>
-IsolLCAndIsolLM;1.0945<br>
-IsolLCAndIsolRB;1.221<br>
-IsolLMAndClean;0.4488<br>
-IsolLMAndIsolRB;0.3933<br>
-IsolRBAndClean;0.1348<br>
-
-### DIT
-HetAndClean;0.3955<br>
-HetAndHomFE;0.2528<br>
-HetAndHomLM;0.1037<br>
-HetAndIsolFE;0.3329<br>
-HetAndIsolLC;0.255<br>
-HetAndIsolLM;0.0308<br>
-HetAndIsolRB;0.0696<br>
-HomFEAndClean;0.0944<br>
-HomFEAndIsolFE;0.0296<br>
-HomLMAndClean;0.3879<br>
-HomLMAndIsolFE;0.3062<br>
-HomLMAndIsolLC;0.202<br>
-IsolFEAndClean;0.0854<br>
-IsolLCAndClean;0.1364<br>
-IsolLMAndClean;0.4835<br>
-IsolLMAndIsolRB;0.0523<br>
-IsolRBAndClean;0.4482<br>
-
-### RFC
-HetAndClean;1.3022<br>
-HetAndHomFE;0.7621<br>
-HetAndHomLM;0.7833<br>
-HetAndIsolFE;1.0912<br>
-HetAndIsolLM;0.8401<br>
-HetAndIsolRB;1.2588<br>
-HomFEAndClean;0.7698<br>
-HomFEAndIsolFE;0.4225<br>
-HomFEAndIsolLM;0.0099<br>
-HomFEAndIsolRB;0.6967<br>
-HomLMAndClean;1.1527<br>
-HomLMAndIsolFE;0.706<br>
-HomLMAndIsolLM;0.1222<br>
-HomLMAndIsolRB;1.1069<br>
-IsolFEAndClean;0.5076<br>
-IsolFEAndIsolRB;0.3971<br>
-IsolLCAndClean;1.2916<br>
-IsolLCAndIsolLM;0.9573<br>
-IsolLCAndIsolRB;1.2558<br>
-IsolLMAndClean;1.0671<br>
-IsolLMAndIsolRB;1.0144<br>
-IsolRBAndClean;0.1503<br>
-
-### maxNest
-HetAndClean;0.2308<br>
-HetAndHomFE;0.0808<br>
-HetAndHomLM;0.2537<br>
-HetAndIsolFE;0.1736<br>
-HetAndIsolLM;0.361<br>
-HetAndIsolRB;0.3358<br>
-HomFEAndClean;0.1532<br>
-HomFEAndHomLM;0.1808<br>
-HomFEAndIsolFE;0.0978<br>
-HomFEAndIsolLM;0.3027<br>
-HomFEAndIsolRB;0.273<br>
-HomLMAndIsolLM;0.1753<br>
-HomLMAndIsolRB;0.1235<br>
-IsolFEAndClean;0.0415<br>
-IsolFEAndIsolLM;0.2025<br>
-IsolFEAndIsolRB;0.1695<br>
-IsolLCAndClean;0.5257<br>
-IsolLCAndIsolLM;0.622<br>
-IsolLCAndIsolRB;0.6041<br>
-
-## Negatives
-### CBO
-HetAndIsolLC;-0.3126<br>
-HomFEAndHomLM;-0.3868<br>
-HomFEAndIsolLC;-0.7744<br>
-HomFEAndIsolLM;-0.3174<br>
-HomLMAndIsolLC;-0.5709<br>
-IsolFEAndIsolLC;-1.0448<br>
-IsolFEAndIsolLM;-0.8222<br>
-IsolFEAndIsolRB;-0.0562<br>
-
-### WMC
-HetAndIsolLC;-0.3958<br>
-HomFEAndHomLM;-0.1489<br>
-HomFEAndIsolLC;-0.9201<br>
-HomLMAndIsolLC;-0.8982<br>
-IsolFEAndIsolLC;-1.1725<br>
-IsolFEAndIsolLM;-0.22<br>
-
-### DIT
-HomFEAndHomLM;-0.2002<br>
-HomFEAndIsolLC;-0.0228<br>
-HomFEAndIsolLM;-0.2726<br>
-HomFEAndIsolRB;-0.2396<br>
-HomLMAndIsolLM;-0.0979<br>
-HomLMAndIsolRB;-0.0491<br>
-IsolFEAndIsolLC;-0.0625<br>
-IsolFEAndIsolLM;-0.4032<br>
-IsolFEAndIsolRB;-0.3649<br>
-IsolLCAndIsolLM;-0.2857<br>
-IsolLCAndIsolRB;-0.2485<br>
-
-### RFC
-HetAndIsolLC;-0.2992<br>
-HomFEAndHomLM;-0.0751<br>
-HomFEAndIsolLC;-0.9082<br>
-HomLMAndIsolLC;-0.9172<br>
-IsolFEAndIsolLC;-1.1369<br>
-IsolFEAndIsolLM;-0.6023<br>
-
-### maxNest
-HetAndIsolLC;-0.3093<br>
-HomFEAndIsolLC;-0.3873<br>
-HomLMAndClean;-0.0502<br>
-HomLMAndIsolFE;-0.0758<br>
-HomLMAndIsolLC;-0.5399<br>
-IsolFEAndIsolLC;-0.4673<br>
-IsolLMAndClean;-0.2758<br>
-IsolLMAndIsolRB;-0.112<br>
-IsolRBAndClean;-0.2097<br>
-
-
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
-<style>
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 14">
+<style>
 <!--table
-	{mso-displayed-decimal-separator:"\,";
-	mso-displayed-thousand-separator:"\.";}
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
 .xl1513443
 	{padding-top:1px;
 	padding-right:1px;
