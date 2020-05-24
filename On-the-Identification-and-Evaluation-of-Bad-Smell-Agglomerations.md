@@ -377,7 +377,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1516558 style='height:15.0pt'>HomogeneousFE</td>
-  <td class=xl1516558>-	0.253</td>
+  <td class=xl1516558>-0.253</td>
   <td class=xl1516558>~</td>
   <td class=xl1516558>-0.200</td>
   <td class=xl1516558>-0.023</td>
