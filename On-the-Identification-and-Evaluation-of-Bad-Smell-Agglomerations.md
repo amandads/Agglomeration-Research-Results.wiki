@@ -56,13 +56,23 @@ For example, for the CBO metric, the pair Heterogeneous and Clean is 0.8383, and
 
 ## CBO
 
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+
+</head>
+
 <body>
 
 <table border=0 cellpadding=0 cellspacing=0 width=576 style='border-collapse:
  collapse;table-layout:fixed;width:432pt'>
  <col width=64 span=9 style='width:48pt'>
  <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl1513443 width=64 style='height:15.0pt;width:48pt'>Agglomeration Type</td>
+  <td height=20 class=xl1513443 width=64 style='height:15.0pt;width:48pt'></td>
+  <td class=xl1513443 width=64 style='width:48pt'>Agg.<span
+  style='display:none'>Type</span></td>
   <td class=xl1513443 width=64 style='width:48pt'>Heteroge<span
   style='display:none'>neous</span></td>
   <td class=xl1513443 width=64 style='width:48pt'>Homogen<span
