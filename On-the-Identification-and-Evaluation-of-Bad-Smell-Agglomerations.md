@@ -521,7 +521,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
   <td class=xl1517341>~</td>
   <td class=xl1517341>-0.075</td>
   <td class=xl1517341>-0.908</td>
-  <td class=xl1517341>0.700</td>
+  <td class=xl1517341>0.697</td>
   <td class=xl1517341>0.423</td>
   <td class=xl1517341>0.010</td>
   <td class=xl1517341>0.770</td>
@@ -675,7 +675,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
   <td class=xl1518230>0.123</td>
   <td class=xl1518230>-0.076</td>
   <td class=xl1518230>0.175</td>
-  <td class=xl1518230>-	0.050</td>
+  <td class=xl1518230>-0.050</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl1518230 style='height:15.0pt'>IsolatedLC</td>
@@ -704,7 +704,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
   <td class=xl1518230>-0.174</td>
   <td class=xl1518230>-0.098</td>
   <td class=xl1518230>0.076</td>
-  <td class=xl1518230>-	0.467</td>
+  <td class=xl1518230>-0.467</td>
   <td class=xl1518230>0.169</td>
   <td class=xl1518230>~</td>
   <td class=xl1518230>0.202</td>
