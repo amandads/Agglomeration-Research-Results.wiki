@@ -47,7 +47,7 @@ Based on: Michele Lanza, Radu Marinescu, and Stéphane Ducasse. 2005. Object-Ori
 
 
 # Downloading Ground Truth
-The Ground Truth can be viewed and downloaded [Here](https://github.com/amandads/Agglomeration-Research-Results/blob/master/agglClassified.txt)
+The Ground Truth can be viewed and downloaded [Here](https://github.com/amandads/Agglomeration-Research-Results/blob/master/agglomerations.csv)
 
 # Cohen's d Results
 
