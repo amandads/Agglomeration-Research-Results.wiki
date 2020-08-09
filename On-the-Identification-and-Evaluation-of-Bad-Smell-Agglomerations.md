@@ -19,9 +19,8 @@ The R Script to generate the association rules can be downloaded [Here](https://
 
 <body>
 
-
-<table border=0 cellpadding=0 cellspacing=0 width=576 style='border-collapse: collapse;table-layout:fixed;width:432pt'>
- <col width=90 span=9 style='width:48pt'>
+<table border=0 cellpadding=0 cellspacing=0 width=576 style='border-collapse: collapse;table-layout:fixed;width:600pt'>
+ <col width=90 span=13 style='width:48pt'>
   <tr height=20 style='height:15.0pt'>
     <th>Rule</th>
     <th>Odds Ratio</th> 
