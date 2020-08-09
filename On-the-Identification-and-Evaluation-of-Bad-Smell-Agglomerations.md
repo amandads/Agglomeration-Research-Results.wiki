@@ -16,28 +16,59 @@ The R Script to generate the association rules can be downloaded [Here](https://
 
 ##Obtained Metrics
 
-Rule 1 - LC, LM -> FE
-Rule 2 - RB, LM -> FE
-Rule 3 - LC, RB -> FE
-Rule 4 - LC, LM, RB -> FE
+
+<body>
 
 
-   confidence   oddsRatio    leverage
-1  0.6786571    2.131297     0.010778224
-2  0.6138614    1.586594     0.008060878
-3  0.7560521    3.262021     0.020220245
-4  0.7336449    2.736202     0.007326448 
-
-  certainty   doc         imbalance    kappa            mutualInformation
-1 0.3452276   0.1809379   0.8413018    0.04242933       0.016855953
-2 0.2131991   0.1133655   0.8018681    0.03174777       0.006797071
-3 0.5029287   0.2688471   0.8074373    0.07965158       0.040218169
-4 0.4572714   0.2319890   0.9201767    0.02880873       0.024626242
-
-Chi-Square
-
-Rules Order
-51.15140  23.96867 142.58454  44.58015
+<table border=0 cellpadding=0 cellspacing=0 width=576 style='border-collapse: collapse;table-layout:fixed;width:432pt'>
+ <col width=64 span=9 style='width:48pt'>
+  <tr height=20 style='height:15.0pt'>
+    <th>Rule</th>
+    <th>Odds Ratio</th> 
+    <th>Leverage</th>
+    <th>Certainty</th>
+    <th>Doc</th>
+    <th>Kappa</th>
+    <th>Mutual Information</th>
+  </tr>
+   <tr height=20 style='height:15.0pt'>
+    <td>LC, LM -> FE</td>
+    <td>2.131</td>
+    <td>0.101</td>
+    <td>0.345</td>
+    <td>0.181</td>
+    <td>0.042</td>
+    <td>0.017</td>
+  </tr>
+  <tr height=20 style='height:15.0pt'>
+    <td>RB, LM -> FE</td>
+    <td>1.587</td>
+    <td>0.008</td>
+    <td>0.213</td>
+    <td>0.113</td>
+    <td>0.032</td>
+    <td>0.007</td>
+  </tr>
+   <tr height=20 style='height:15.0pt'>
+    <td>LC, RB -> FE</td>
+    <td>3.262</td>
+    <td>0.020</td>
+    <td>0.503</td>
+    <td>0.269</td>
+    <td>0.080</td>
+    <td>0.040</td>
+  </tr>
+  <tr height=20 style='height:15.0pt'>
+  <td>LC, LM, RB -> FE </td>
+    <td>2.736</td>
+    <td>0.007</td>
+    <td>0.457</td>
+    <td>0.232</td>
+    <td>0.029</td>
+    <td>0.025</td>
+  </tr>
+</table>
+</body>
 
 
 
