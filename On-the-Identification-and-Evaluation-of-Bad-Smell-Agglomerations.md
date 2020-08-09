@@ -11,10 +11,10 @@ The first column of the table presents the system name and its respective versio
 <br>
 Ewan Tempero, Craig Anslow, Jens Dietrich, Ted Han, Jing Li, Markus Lumpe, Hayden Melton and James Noble 'Qualitas Corpus: A Curated Collection of Java Code for Empirical Studies' 2010 Asia Pacific Software Engineering Conference (APSEC2010), pp336–345, December 2010.
 
-#Association Rules R Script
+# Association Rules R Script
 The R Script to generate the association rules can be downloaded [Here](https://github.com/amandads/Agglomeration-Research-Results/blob/master/associationRulesGeneration.R)
 
-##Obtained Metrics
+## Obtained Metrics
 
 
 <body>
