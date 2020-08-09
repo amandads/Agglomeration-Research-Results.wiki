@@ -22,7 +22,7 @@ The R Script to generate the association rules can be downloaded [Here](https://
 <table border=0 cellpadding=0 cellspacing=0 width=576 style='border-collapse: collapse;table-layout:fixed;width:600pt'>
  <col width=90 span=13 style='width:48pt'>
   <tr height=20 style='height:15.0pt'>
-    <th>Rule</th>
+    <th width="50%">Rule</th>
     <th>Odds Ratio</th> 
     <th>Leverage</th>
     <th>Certainty</th>
@@ -31,7 +31,7 @@ The R Script to generate the association rules can be downloaded [Here](https://
     <th>Mutual Information</th>
   </tr>
    <tr height=20 style='height:15.0pt'>
-    <td>LC, LM -> FE</td>
+    <td width="50%">LC, LM -> FE</td>
     <td>2.131</td>
     <td>0.101</td>
     <td>0.345</td>
@@ -40,7 +40,7 @@ The R Script to generate the association rules can be downloaded [Here](https://
     <td>0.017</td>
   </tr>
   <tr height=20 style='height:15.0pt'>
-    <td>RB, LM -> FE</td>
+    <td width="50%">RB, LM -> FE</td>
     <td>1.587</td>
     <td>0.008</td>
     <td>0.213</td>
@@ -49,7 +49,7 @@ The R Script to generate the association rules can be downloaded [Here](https://
     <td>0.007</td>
   </tr>
    <tr height=20 style='height:15.0pt'>
-    <td>LC, RB -> FE</td>
+    <td width="50%">LC, RB -> FE</td>
     <td>3.262</td>
     <td>0.020</td>
     <td>0.503</td>
@@ -58,7 +58,7 @@ The R Script to generate the association rules can be downloaded [Here](https://
     <td>0.040</td>
   </tr>
   <tr height=20 style='height:15.0pt'>
-  <td>LC, LM, RB -> FE </td>
+  <td width="50%">LC, LM, RB -> FE </td>
     <td>2.736</td>
     <td>0.007</td>
     <td>0.457</td>
